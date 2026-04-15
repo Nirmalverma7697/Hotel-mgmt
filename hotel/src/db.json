@@ -1,0 +1,125 @@
+{
+  "Hotel": [
+    {
+      "id": "9c36",
+      "fullname": "priya",
+      "email": "priya@gmail.com",
+      "phone": "3485345734",
+      "checkin": "2025-09-20",
+      "checkout": "2025-09-27",
+      "guests": 1,
+      "roomtype": "single",
+      "requests": "water"
+    },
+    {
+      "id": "8f61",
+      "fullname": "Aman tyagi",
+      "email": "amantyagi7024@gmail.com",
+      "phone": "3333333333",
+      "checkin": "2025-09-26",
+      "checkout": "2025-09-27",
+      "guests": 1,
+      "roomtype": "family",
+      "requests": "ac room "
+    },
+    {
+      "id": "e0c2",
+      "fullname": "jivan",
+      "email": "jivan@gmail.com",
+      "phone": "9999999999",
+      "checkin": "2025-09-26",
+      "checkout": "2025-09-27",
+      "guests": 1,
+      "roomtype": "single",
+      "requests": "afdsfsdaf"
+    },
+    {
+      "id": "32de",
+      "fullname": "Aman tyagi",
+      "email": "amantyagi7024@gmail.com",
+      "phone": "1234550000",
+      "checkin": "2025-09-16",
+      "checkout": "2025-09-18",
+      "guests": 1,
+      "roomtype": "double",
+      "requests": "3"
+    },
+    {
+      "id": "c31a",
+      "fullname": "sumit",
+      "email": "sumit@gmail.com",
+      "phone": "9403444234",
+      "checkin": "2025-09-20",
+      "checkout": "2025-09-27",
+      "guests": 1,
+      "roomtype": "double",
+      "requests": "3"
+    },
+    {
+      "id": "67f1",
+      "fullname": "ashu",
+      "email": "ashu@gmail.com",
+      "phone": "7471108280",
+      "checkin": "2025-09-26",
+      "checkout": "2025-10-04",
+      "guests": "6",
+      "roomtype": "double",
+      "requests": "ssccgl"
+    },
+    {
+      "id": "6362",
+      "fullname": "monu",
+      "email": "monudon@gmail.com",
+      "phone": "9999999999",
+      "checkin": "2025-09-20",
+      "checkout": "2025-09-27",
+      "guests": "3",
+      "roomtype": "single",
+      "requests": "paan hona chaiye"
+    },
+    {
+      "id": "6e82",
+      "fullname": "abc",
+      "email": "abcdef4512@gmail.com",
+      "phone": "3333333333",
+      "checkin": "2025-10-02",
+      "checkout": "2025-10-03",
+      "guests": 1,
+      "roomtype": "suite",
+      "requests": "4"
+    },
+    {
+      "id": "dbe5",
+      "fullname": "rohit",
+      "email": "rohit@gmail.com",
+      "phone": "9999999999",
+      "checkin": "2025-09-26",
+      "checkout": "2025-10-03",
+      "guests": 1,
+      "roomtype": "double",
+      "requests": "2"
+    },
+    {
+      "id": "310d",
+      "fullname": "aman",
+      "email": "admin@gmail.com",
+      "phone": "4444444444",
+      "checkin": "2025-10-04",
+      "checkout": "2025-10-04",
+      "guests": "6",
+      "roomtype": "family",
+      "requests": "1"
+    },
+    {
+      "id": "36a0",
+      "fullname": "neeraj sir",
+      "email": "neerajsir@gmail.com",
+      "phone": "4354354354",
+      "checkin": "2025-09-27",
+      "checkout": "2025-09-27",
+      "guests": 1,
+      "roomtype": "single",
+      "requests": "no"
+    }
+  ]
+}

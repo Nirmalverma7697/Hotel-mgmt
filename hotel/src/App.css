@@ -1,0 +1,773 @@
+/* #root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+}
+
+.logo {
+  height: 6em;
+  padding: 1.5em;
+  will-change: filter;
+  transition: filter 300ms;
+}
+.logo:hover {
+  filter: drop-shadow(0 0 2em #646cffaa);
+}
+.logo.react:hover {
+  filter: drop-shadow(0 0 2em #61dafbaa);
+}
+
+@keyframes logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  a:nth-of-type(2) .logo {
+    animation: logo-spin infinite 20s linear;
+  }
+}
+
+.card {
+  padding: 2em;
+}
+
+.read-the-docs {
+  color: #888;
+} */
+
+
+/* hotel card page code  */
+
+.hotelcardcontent {
+  text-align: center;
+  font-size: 28px;
+  margin-bottom: 10px;
+  color: teal;
+}
+
+.hotelcardsubcontent {
+  text-align: center;
+  font-size: 16px;
+  max-width: 600px;
+  margin: 0 auto 30px auto;
+  color: #555;
+  line-height: 1.5;
+  padding: 0 10px;
+}
+
+/* ✅ Responsive */
+@media (max-width: 768px) {
+  .hotelcardcontent {
+    font-size: 24px;
+    margin-top: 165px;
+  }
+
+  .hotelcardsubcontent {
+    font-size: 14px;
+    padding: 0 15px;
+  }
+}
+
+@media (max-width: 480px) {
+  .hotelcardcontent {
+    font-size: 20px;
+  }
+
+  .hotelcardsubcontent {
+    font-size: 13px;
+    line-height: 1.4;
+    padding: 0 12px;
+  }
+}
+
+
+/* Hotel container responsive grid */
+.hotel-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 15px;
+}
+
+/* Hotel card */
+.hotel-card {
+  background: #fff;
+  border-radius: 10px;
+  padding: 12px;
+  text-align: center;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.hotel-card img {
+  width: 100%;
+  height: 140px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.stars {
+  color: #ffc107; /* yellow stars */
+  font-size: 18px;
+  margin: 5px 0;
+}
+
+.price {
+  font-weight: bold;
+  margin: 5px 0;
+}
+
+button {
+  background: teal;
+  color: #fff;
+  border: none;
+  padding: 6px 10px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  background: #006666;
+}
+
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f4f4f4;
+  margin: 0;
+  padding: 20px;
+}
+
+.hotel-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 15px;
+}
+
+.hotel-card {
+  background: #fff;
+  border-radius: 10px;
+  padding: 12px;
+  text-align: center;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.hotel-card img {
+  width: 100%;
+  height: 140px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.stars {
+  color: #ffc107; /* yellow stars */
+  font-size: 18px;
+  margin: 5px 0;
+}
+
+.price {
+  font-weight: bold;
+  margin: 5px 0;
+}
+
+button {
+  background: teal;
+  color: #fff;
+  border: none;
+  padding: 6px 10px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+/* exclusive offers css */
+
+/* General styles */
+.container {
+  max-width: 1200px;
+  margin: auto;
+  padding: 20px;
+  text-align: center;
+}
+
+.heading {
+  font-size: 2rem;
+  margin-bottom: 10px;
+  color: #0f6f6f;
+}
+
+.subheading {
+  font-size: 1rem;
+  color: #666;
+  margin-bottom: 30px;
+}
+
+/* Cards grid */
+.offers {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 20px;
+}
+
+.card {
+  background: #fff;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  overflow: hidden;
+  transition: transform 0.3s;
+  padding-bottom: 15px;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+.card img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+
+.card h2 {
+  margin: 15px 0 10px;
+  font-size: 1.2rem;
+  color: #0b3b3b;
+}
+
+.card p {
+  font-size: 0.95rem;
+  color: #555;
+  padding: 0 10px;
+  margin-bottom: 15px;
+}
+
+.card button {
+  background: #ff6b35;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  font-size: 1rem;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.card button:hover {
+  background: #e65a28;
+}
+
+/* Responsive breakpoints */
+@media (min-width: 600px) {
+  .offers {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (min-width: 900px) {
+  .offers {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+@media (min-width: 1200px) {
+  .offers {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
+
+
+/* testimotion page */
+
+/* General */
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f5f5f5;
+  color: #333;
+}
+
+/* Section */
+.testimonial-section {
+  max-width: 1200px;
+  margin: auto;
+  padding: 40px 20px;
+  text-align: center;
+}
+
+.heading {
+  font-size: 2rem;
+  margin-bottom: 10px;
+  color: #0f6f6f;
+}
+
+.subheading {
+  font-size: 1rem;
+  color: #666;
+  margin-bottom: 30px;
+}
+
+/* Testimonial Grid */
+.testimonials {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 20px;
+}
+
+/* Card */
+.testimonial-card {
+  background: #fff;
+  border-radius: 10px;
+  padding: 20px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  transition: transform 0.3s;
+}
+
+.testimonial-card:hover {
+  transform: translateY(-5px);
+}
+
+.testimonial-card img {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-bottom: 10px;
+}
+
+.testimonial-card h3 {
+  margin: 5px 0;
+  font-size: 1.1rem;
+  color: #0b3b3b;
+}
+
+.location {
+  font-size: 0.9rem;
+  color: #777;
+}
+
+.stars {
+  font-size: 1rem;
+  margin: 10px 0;
+  color: #ff6b35;
+}
+
+.review {
+  font-size: 0.95rem;
+  color: #555;
+  line-height: 1.4;
+}
+
+/* Responsive */
+@media (min-width: 600px) {
+  .testimonials {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (min-width: 900px) {
+  .testimonials {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+
+/* hotelslist page css */
+
+
+
+.heading {
+  text-align: center;
+  font-size: 2.2rem;
+  margin-bottom: 20px;
+  margin-top: 50px;
+  color: #333;
+}
+
+.hotel-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+}
+
+.hotel-card {
+  background: white;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  text-align: center;
+  padding: 15px;
+  transition: transform 0.3s ease;
+}
+
+.hotel-card:hover {
+  transform: translateY(-8px);
+}
+
+.hotel-card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+.hotel-card h2 {
+  font-size: 1.2rem;
+  margin: 10px 0;
+  color: #222;
+}
+
+.location {
+  font-size: 0.9rem;
+  color: gray;
+}
+
+.rating {
+  margin: 5px 0;
+  color: #f39c12;
+}
+
+.price {
+  font-weight: bold;
+  margin: 8px 0;
+  color: #27ae60;
+}
+
+.btn1, .btn2 {
+  padding: 10px 16px;
+  border: none;
+  border-radius: 8px;
+  margin: 5px;
+  cursor: pointer;
+  font-size: 0.9rem;
+  transition: all 0.3s ease;
+}
+
+.btn1 {
+  background: #007BFF;
+  color: white;
+}
+
+.btn1:hover {
+  background: #0056b3;
+}
+
+.btn2 {
+  background: #f1f1f1;
+  color: #333;
+}
+
+.btn2:hover {
+  background: #ddd;
+}
+
+
+/* booking form css */
+/* General Styling */
+
+/* Form Container */
+.hotel-form-section {
+  max-width: 500px;
+  background: #fff;
+  margin: 30px auto;
+  margin-top: 80px;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}
+
+/* Title */
+.form-title {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #2c3e50;
+}
+
+/* Form Fields */
+.hotel-form label {
+  display: block;
+  margin: 10px 0 5px;
+  font-weight: bold;
+  color: #333;
+}
+
+.hotel-form input,
+.hotel-form select,
+.hotel-form textarea {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  outline: none;
+  margin-bottom: 15px;
+  font-size: 14px;
+}
+
+.hotel-form input:focus,
+.hotel-form select:focus,
+.hotel-form textarea:focus {
+  border-color: #3498db;
+}
+
+/* Button */
+.book-btn {
+  width: 100%;
+  padding: 12px;
+  background: #3498db;
+  border: none;
+  border-radius: 8px;
+  color: white;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.book-btn:hover {
+  background: #2980b9;
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+  .hotel-form-section {
+    margin: 15px;
+    padding: 20px;
+  }
+
+  .book-btn {
+    font-size: 14px;
+    padding: 10px;
+  }
+}
+
+
+
+/* mybooking page  */
+/* download button */
+.downloadbtn {
+  display: inline-block;
+  padding: 10px 20px;
+  background-color: #ff512f;   /* gradient ke liye ek simple color */
+  background-image: linear-gradient(90deg, #ff512f, #dd2476);
+  color: white;
+  font-weight: bold;
+  text-decoration: none;
+  border-radius: 8px;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.2);
+  text-align: center;
+  margin-left: 10px;
+}
+
+.downloadbtn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 10px rgba(0,0,0,0.25);
+  background-image: linear-gradient(90deg, #dd2476, #ff512f);
+}
+
+.downloadbtn:active {
+  transform: translateY(0);
+  box-shadow: 0 3px 5px rgba(0,0,0,0.2);
+}
+@media (max-width: 768px) {
+  .downloadbtn{
+    margin-top: 10px;
+    margin-right: 20px;
+  }
+}
+
+/* download button end */
+
+/* Booking info wrapper */
+.mybook-info {
+  max-width: 600px;
+  margin: 50px auto;
+  padding: 25px;
+  background: #ffffff;
+  border-radius: 16px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Heading */
+.mybook-info h1 {
+  text-align: center;
+  font-size: 2rem;
+  color: #2c3e50;
+  margin-bottom: 25px;
+  border-bottom: 2px solid #3498db;
+  display: inline-block;
+  padding-bottom: 5px;
+}
+
+/* Booking detail rows */
+.mybook-info p {
+  font-size: 1rem;
+  margin: 12px 0;
+  line-height: 1.6;
+  color: #444;
+}
+
+/* Label (strong text) */
+.mybook-info p strong {
+  color: #3498db;
+  font-weight: 600;
+  margin-right: 8px;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .mybook-info {
+    width: 90%;
+    padding: 20px;
+  }
+
+  .mybook-info h1 {
+    font-size: 1.6rem;
+  }
+
+  .mybook-info p {
+    font-size: 0.95rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .mybook-info {
+    padding: 15px;
+  }
+
+  .mybook-info h1 {
+    font-size: 1.4rem;
+  }
+
+  .mybook-info p {
+    font-size: 0.9rem;
+  }
+}
+
+
+/* admindashboard page css */
+/* Table wrapper */
+.adtable-wrapper {
+  width: 100%;
+  overflow-x: auto;
+  margin: 20px 0;
+  padding: 10px;
+  box-sizing: border-box;
+  margin-top: 100px;
+}
+
+/* Main table */
+.adtable {
+  width: 100%;
+  border-collapse: collapse;
+  background: #ffffff;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+}
+
+/* Table head */
+.adthead th {
+  background: #007bff;
+  color: #fff;
+  text-align: left;
+  padding: 14px 16px;
+  font-size: 15px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+/* Table rows */
+.adtbody td {
+  padding: 12px 16px;
+  border-bottom: 1px solid #eaeaea;
+  font-size: 14px;
+  color: #333;
+}
+
+/* Alternate row color */
+.adtbody tr:nth-child(even) {
+  background: #f9f9f9;
+}
+
+/* Hover effect on row */
+.adtbody tr:hover {
+  background: #eef5ff;
+  transition: background 0.3s ease;
+}
+
+/* Responsive labels (mobile view) */
+@media (max-width: 768px) {
+  .adtable thead {
+    display: none;
+  }
+
+  .adtable,
+  .adtbody,
+  .adtbody tr,
+  .adtbody td {
+    display: block;
+    width: 100%;
+  }
+
+  .adtbody tr {
+    margin-bottom: 15px;
+    background: #fff;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+    padding: 10px;
+  }
+
+  .adtbody td {
+    text-align: right;
+    padding-left: 50%;
+    position: relative;
+    border-bottom: none;
+  }
+
+  .adtbody td::before {
+    content: attr(data-label);
+    position: absolute;
+    left: 16px;
+    width: 45%;
+    font-weight: 600;
+    text-align: left;
+    color: #555;
+  }
+}
+
+/* Edit & Delete buttons */
+.adtbody button {
+  border: none;
+  background: none;
+  cursor: pointer;
+  font-size: 18px;
+  transition: transform 0.2s ease, color 0.2s ease;
+}
+
+/* Edit icon */
+.adtbody button svg {
+  vertical-align: middle;
+}
+
+/* Edit button color */
+.adtbody td button:first-child {
+  color: #007bff;
+}
+.adtbody td button:first-child:hover {
+  color: #0056b3;
+  transform: scale(1.2);
+}
+
+/* Delete button color */
+.adtbody td button:last-child {
+  color: #dc3545;
+}
+.adtbody td button:last-child:hover {
+  color: #a71d2a;
+  transform: scale(1.2);
+}
